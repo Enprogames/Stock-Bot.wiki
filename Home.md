@@ -2,7 +2,7 @@
 
 ## Process for how the stock trading algorithm will work
 
-![](https://github.com/Enprogames/Stock-Bot/blob/main/Documentation/Stock%20data%20processing.PNG)
+![](https://github.com/Enprogames/Stock-Bot/blob/main/Documentation/stock_algorithm_app_structure.jpg)
 
 ## Trading Algorithm
 Continually loops and sees if new data is available from the Data Provider objects.
